@@ -1,0 +1,33 @@
+.layout {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "main sidebar";
+  grid-template-columns: minmax(0, 1fr) 18rem;
+  gap: 1.5rem;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}
+
+.layout__header {
+  grid-area: header;
+}
+
+.layout__main {
+  grid-area: main;
+}
+
+.layout__sidebar {
+  grid-area: sidebar;
+}
+
+@media (max-width: 48rem) {
+  .layout {
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar";
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
