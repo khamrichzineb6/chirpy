@@ -1,0 +1,6 @@
+.post-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--radius) / 2);
+}

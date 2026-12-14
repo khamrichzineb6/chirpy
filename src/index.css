@@ -1,0 +1,44 @@
+:root {
+  --ink: #16302b;
+  --ink-soft: #52665f;
+  --paper: #eef3f0;
+  --surface: #ffffff;
+  --line: #d3ded8;
+  --accent: #b5401b;
+  --radius: 0.75rem;
+
+  color: var(--ink);
+  background: var(--paper);
+  font-family: system-ui, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}

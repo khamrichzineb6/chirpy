@@ -1,4 +1,5 @@
 import { PostBody } from "./PostBody";
+import "./PostImageBody.css";
 
 interface PostImageBodyProps {
   content: string;

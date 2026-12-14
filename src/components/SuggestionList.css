@@ -1,0 +1,16 @@
+.suggestions {
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.suggestions h2 {
+  margin-bottom: 1rem;
+  font-size: 1.125rem;
+}
+
+.suggestions ul {
+  display: grid;
+  gap: 1rem;
+}

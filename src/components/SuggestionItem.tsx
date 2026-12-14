@@ -1,5 +1,6 @@
 import type { User } from "../types";
 import { Avatar } from "./Avatar";
+import "./SuggestionItem.css";
 
 interface SuggestionItemProps {
   user: User;

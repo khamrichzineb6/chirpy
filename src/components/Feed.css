@@ -1,0 +1,12 @@
+.feed {
+  display: grid;
+  gap: 1rem;
+}
+
+.feed-empty {
+  padding: 3rem 1rem;
+  border: 2px dashed var(--line);
+  border-radius: var(--radius);
+  color: var(--ink-soft);
+  text-align: center;
+}

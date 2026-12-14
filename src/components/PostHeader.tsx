@@ -1,6 +1,7 @@
 import type { User } from "../types";
 import { formatRelativeTime } from "../utils/date";
 import { Avatar } from "./Avatar";
+import "./PostHeader.css";
 
 interface PostHeaderProps {
   author: User;

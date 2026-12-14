@@ -1,5 +1,6 @@
 import type { User } from "../types";
 import { SuggestionItem } from "./SuggestionItem";
+import "./SuggestionList.css";
 
 interface SuggestionListProps {
   users: User[];

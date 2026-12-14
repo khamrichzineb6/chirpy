@@ -1,0 +1,31 @@
+.suggestion {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.suggestion__identity {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  font-size: 0.875rem;
+  line-height: 1.3;
+}
+
+.suggestion__identity span {
+  color: var(--ink-soft);
+}
+
+.suggestion button {
+  padding: 0.25rem 0.75rem;
+  border: 0;
+  border-radius: 2rem;
+  background: var(--accent);
+  color: var(--surface);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.suggestion button:hover {
+  background: var(--ink);
+}
