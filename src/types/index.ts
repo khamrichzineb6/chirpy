@@ -6,7 +6,7 @@ export interface User {
   bio: string;
 }
 
-export interface Post {
+interface BasePost {
   id: string;
   author: User;
   content: string;
@@ -14,3 +14,16 @@ export interface Post {
   likes: number;
   comments: number;
 }
+
+export interface TextPost extends BasePost {
+  kind: "text";
+}
+
+export interface ImagePost extends BasePost {
+  kind: "image";
+  imageUrl: string;
+  imageAlt: string;
+}
+
+// Union discriminée : imageUrl n'est lisible qu'après avoir testé kind.
+export type Post = TextPost | ImagePost;
